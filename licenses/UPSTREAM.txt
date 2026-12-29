@@ -1,0 +1,4 @@
+Khatkhan, Reza Roustaei, https://github.com/RezaRoustaei/khatkhan (64c83e4e42651704b2698c8f5c9ab852dde500e0), release v1.0.0 model.
+The lexicon and count lists, distributed under CC BY-SA 4.0, were decompressed without changing their text from the official release. Original source and compressed files: https://github.com/RezaRoustaei/khatkhan/releases/tag/v1.0.0
+ParisaOCR, Ali Javadi, https://github.com/givia/ParisaOCR (d7830207336b499d8ea208552c80cc050086a5ac).
+Both original JavaScript OCR implementations are included intact; the wrapper and user interface are new. Models execute using ONNX Runtime Web 1.31.1.
